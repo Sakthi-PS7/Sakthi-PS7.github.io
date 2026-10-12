@@ -1,5 +1,5 @@
 # **Sakthivel Ponnampalayam Sivakumar**
-Boston, MA | (857) 506-5533 | sakthivel.psivakumar@gmail.com | [linkedin.com/in/sakthivelps](https://linkedin.com/in/sakthivelps) | [sakthi-ps7.github.io](https://sakthi-ps7.github.io)
+Boston, MA | sakthivel.psivakumar@gmail.com | [linkedin.com/in/sakthivelps](https://linkedin.com/in/sakthivelps) | [sakthi-ps7.github.io](https://sakthi-ps7.github.io)
 
 **Available for full-time roles from January 2027**
 
