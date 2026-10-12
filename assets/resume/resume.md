@@ -1,64 +1,18 @@
 # **Sakthivel Ponnampalayam Sivakumar**
-Boston, MA | (857)-506-5533 | [ponnampalayamsivak.s@northeastern.edu](mailto:ponnampalayamsivak.s@northeastern.edu) | [linkedin.com/in/sakthivelps](https://linkedin.com/in/sakthivelps)
+Boston, MA | (857) 506-5533 | sakthivel.psivakumar@gmail.com | [linkedin.com/in/sakthivelps](https://linkedin.com/in/sakthivelps) | [sakthi-ps7.github.io](https://sakthi-ps7.github.io)
 
----
-
-## **Summary**
-Firmware engineering professional with hands-on experience in **C, C++, and Python**, and competencies in **embedded systems, real-time control, and networking protocols**. Demonstrated ability to design and implement software solutions and device drivers across diverse hardware platforms.  
-**Available for Co-op/Internship from January to August 2026**
+**Available for full-time roles from January 2027**
 
 ---
 
 ## **Education**
 
-**Northeastern University – Boston, USA**  
-*Master of Science, Electrical and Computer Engineering* — *GPA: 3.5*  
-**Dec 2026**  
-Coursework: Computer Architecture, Operating Systems, Hardware and System Security, Computer Networks  
+**Northeastern University – Boston, MA** — *Expected Dec 2026*  
+*Master of Science in Electrical and Computer Engineering* — *GPA: 3.6*  
+Coursework: Computer Architecture, Operating Systems, Computer Networks & Security, Real Time Systems  
 
-**Anna University – Chennai, India**  
-*Bachelor of Engineering, Electronics and Communication Engineering* — *GPA: 3.6*  
-**May 2024**  
-Coursework: Digital Design, Embedded Systems, Digital Signal Processing, Internet of Things  
-
----
-
-## **Work Experience**
-
-### **Movement Neuroscience Lab** — *Firmware Intern*  
-*Boston, MA | Jun 2025 – Present*  
-- Developed hard real-time plugins in **C++** within the Real Time Experimental Interface, enhancing understanding of data flow and latency-sensitive control structures essential for firmware validation and embedded system development.  
-- Engineered the streaming of real-time data over **TCP** from a server to PC, ensuring low latency and reliable delivery, aligning with rigorous unit testing and integration test practices in communication system protocols.  
-
-### **Northeastern University** — *Teaching Assistant*  
-*Boston, MA | Jun 2025 – Aug 2025*  
-- Mentored 10+ students in assembling **RISC-V single-cycle processors** on **TUL PYNQ Z2** boards using **Xilinx Vivado**, reinforcing low-level hardware-software integration required for device driver development.  
-- Conducted weekly sessions on **digital logic fundamentals** — ALUs, register files, memory units, and instruction decoders — bridging theoretical concepts with practical embedded system implementation.  
-
-### **Emertxe** — *Embedded and IoT Engineer Intern*  
-*Bangalore, India | Jan 2023 – Jun 2023*  
-- Designed a **Bash-based system monitoring tool** in Linux to automate CPU, memory, and disk usage data collection every 2 hours, improving visibility into resource utilization.  
-- Built a **low-cost ($15) real-time health monitoring system** using **ESP32**, **MAX30102**, and **OLED**, measuring **SpO2**, **BPM**, and **body temperature**, storing data in **ThingSpeak Cloud** for remote patient tracking.  
-
----
-
-## **Projects**
-
-### **Various Architecture Benchmarking (C, ARM_v8, x86_64, Linux)**  
-*Sep 2025 – Oct 2025*  
-- Benchmarked **Dhrystone** across **ARMv8** and **x86_64**, profiled with **GPROF**, and analyzed assembly-level hotspots.  
-- Optimized **LINPACK** on x86-64 by experimenting with compiler flags, **BLAS/math libraries**, and **FP extensions**.  
-- Produced comparative ISA analysis by compiling Dhrystone basic blocks for ARMv8 vs x86 and explaining each instruction.  
-
-### **Development of OS Primitives (C, Linux, SSH)**  
-*Feb 2025 – Mar 2025*  
-- Built a **Bare-Metal OS implementation in C**, creating custom system call wrappers (read, write, exit), ELF executable loader, and dynamic memory management using **mmap**.  
-- Implemented **multi-threaded context switching** and **stack allocation (4096-byte stacks)** to enable yield-based task scheduling.  
-
-### **Reliable Data Transfer Protocol (C++, WSL, SSH, Vim)**  
-*Oct 2024 – Dec 2024*  
-- Implemented **Alternating Bit** and **Go-Back-N** protocols in **C++**, achieving 95%+ packet delivery rates under varied network loss/corruption conditions.  
-- Conducted performance analysis across **1000+ transmissions** and **6+ network scenarios**, ensuring protocol correctness through checksum validation and timeout mechanisms.  
+**Anna University – Chennai, India** — *May 2024*  
+*Bachelor of Engineering in Electronics and Communication Engineering (Mahatma Gandhi Merit Scholar), Minor in Internet of Things (IoT)*  
 
 ---
 
@@ -66,10 +20,47 @@ Coursework: Digital Design, Embedded Systems, Digital Signal Processing, Interne
 
 | Category | Skills |
 |-----------|--------|
-| **Languages** | C, C++, Embedded C, Python, Assembly (RISC-V), Verilog, Shell/Bash Scripting |
-| **Tools** | Git, CMake, Docker, Wireshark, Xilinx Vivado, KiCAD, LTSpice |
-| **Microcontrollers** | STM32, Arduino, ESP32, Raspberry Pi, Device Drivers |
-| **Protocols** | UART, SPI, I2C, CAN, HTTP, TCP/IP, SSH |
-| **Operating Systems** | Linux, Windows, FreeRTOS |
+| **Languages** | C, C++, Rust, Python, Assembly, MATLAB |
+| **Embedded** | ZephyrRTOS, FreeRTOS, nRF Connect SDK, Embassy, Embedded Linux, TinyML |
+| **Hardware** | nRF52, STM32, ESP32, RPi, Pynq-Z2 FPGA |
+| **Protocols** | CAN, BLE, UART, SPI, I2C, JTAG, TCP/UDP, MQTT, ThreadX |
+| **Tools** | Git, CMake, Docker, GDB, Vivado, Altium, Oscilloscope, Logic Analyzer, Wireshark |
+
+---
+
+## **Work Experience**
+
+### **NodeGlobe Inc** — *Embedded Engineer Co-op*  
+*Boston, MA | Dec 2025 – Apr 2026*  
+- Built C firmware on **Zephyr RTOS (nRF Connect SDK)** for a screenless nRF52840 wearable, with a 4-thread architecture and drivers for the PDM microphone, 2 MB QSPI flash, NVS storage, touch input, and DRV2605L haptics.  
+- Secured **BLE** audio with AES-128-CCM on the CryptoCell-310 via PSA Crypto, using per-packet nonces and authentication tags, and wrote a Python tool to verify decryption.  
+- Profiled an on-device **TinyML** wake-word (VAD) model under full system load, verifying reliable inference within the nRF52840's 256 KB RAM / 1 MB flash budget.  
+- Evaluated the TPS63900 as a replacement for the TPS63020 buck-boost converter, modeling ~34% longer battery life.  
+
+### **Northeastern Electric Racing (FSAE)** — *Firmware Engineer*  
+*Boston, MA | Sep 2025 – Present*  
+- Implemented a feedforward temperature controller in **Rust (Embassy async)** that adjusts thermal response ahead of measured deviation, improving responsiveness over PID-only control.  
+- Developed Cruise Control drive mode with **CAN** speed-limit input, MPH-to-RPM conversion, and linear pedal-torque derating to hold a driver-set speed via the motor controller API.  
+- Built closed-loop thermal control for the LV box: read SHT30 temperature, computed a linear 0-100% PWM duty cycle, and sent it over CAN to the vehicle compute unit, updating the shared CAN database.  
+
+### **Movement Neuroscience Lab** — *Research Intern*  
+*Boston, MA | May 2025 – Present*  
+- Built real-time **C++** modules on RTXI (Xenomai/EVL Linux, 10 kHz loop) for a closed-loop neurostimulation platform that synchronizes a force-tracking task with tES, temporal interference, and TMS output.  
+- Implemented a real-time EEG pipeline (LSL ingest, TMS-artifact reconstruction, notch/bandpass filtering, FFT band power) that modulates tES/TI amplitude in closed loop.  
+- Kept the real-time thread deterministic using lock-free atomic handoffs and by moving Qt/X11 calls off it, avoiding Xenomai secondary-mode switches.  
+
+### **Northeastern University** — *Teaching Assistant (Computer Networks, Digital Design & Computer Architecture)*  
+*Boston, MA | May 2025 – Dec 2025*  
+- Guided 50+ students in learning the OSI fundamentals with conceptual and Wireshark based laboratory assignments.  
+- Conducted weekly office hours on socket programming in Python and routing protocols (TCP/IP), and helped 15+ students build **RISC-V** single-cycle processors on Pynq-Z2 FPGA using Xilinx Vivado.  
+
+---
+
+## **Projects**
+
+### **EV CAN Network: Simulation and Hardware Validation**  
+*Sep 2026 – Present*  
+- Developed a 3-node **ESP32** CAN testbed emulating an EV's ECUs with real sensors, and a **SimPy** discrete-event simulator of the same network, validated against analytical worst-case response-time bounds.  
+- Measured message latency, jitter and deadline misses across bus loads up to 95%, bitrates and fault scenarios, using logic-analyzer timing and 95% confidence intervals to compare simulation with hardware.  
 
 ---

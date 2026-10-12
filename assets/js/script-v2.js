@@ -531,7 +531,7 @@ window.addEventListener("scroll", optimizedScroll);
 
 console.log("%c👋 Welcome to my portfolio!", "color: #ffd700; font-size: 24px; font-weight: bold;");
 console.log("%cInterested in the code? Let's connect!", "color: #a8a8a8; font-size: 14px;");
-console.log("%cEmail: ponnampalayamsivak.s@northeastern.edu", "color: #ffd700; font-size: 12px;");
+console.log("%cEmail: sakthivel.psivakumar@gmail.com", "color: #ffd700; font-size: 12px;");
 
 /*-----------------------------------*\
   #INITIALIZATION
